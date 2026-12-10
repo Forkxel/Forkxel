@@ -85,8 +85,8 @@
        alt="My GitHub streak stats"
      />
   <a href="https://github.com/Forkxel">
-    <img height="180em" src="https://github-readme-stats-eight-theta.vercel.app/api/top-langs/?username=Forkxel&langs_count=8&layout=compact&theme=radical&border_radius=10" alt="Top Languages" />
-  </a>
+  <img height="180em" src="https://github-readme-stats-sigma-five.vercel.app/api/top-langs/?username=Forkxel&langs_count=8&layout=compact&theme=radical&border_radius=10" alt="Top Languages" />
+</a>
 </div>
 
 ###
